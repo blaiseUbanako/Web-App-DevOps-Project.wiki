@@ -1,0 +1,31 @@
+# Welcome to the Web-App-DevOps-Project wiki!
+
+## Application Containerization Process: 
+I've taken the following steps to containerize the application:
+*  Created a Docker directory at the root of the project
+*  Created a DockerFile
+*  Built an image from the DockerFile
+*  Tagged the docker image with version number
+*  Ran the docker container and accessed via the web using predefined exposed ports
+*  Tested the dockerised version of the application to ensure it works as expected
+*  Pushed the image to Docker Registry
+
+## Docker Commands:
+The following Docker commands were used
+Build DockerFile :       docker build -t web-app-devops-project .
+Run Docker Container:    docker run -p 5000:5000 web-app-devops-project
+Tag Docker Image:        docker tag web-app-devops-project blaiseubanako/web-app-devops-project:V1.
+Push to Docker registry: docker push blaiseubanako/web-app-devops-project:V1.
+
+
+## Image Information: 
+Image Name: blaiseubanako/web-app-devops-project:V1.
+Tag: V1.
+Operating system: linux
+Architecture: amd64
+image URL: https://hub.docker.com/repository/docker/blaiseubanako/web-app-devops-project/
+
+## Image Use
+pull docker image from the image URL above
+Run image : docker run -p 5000:5000 web-app-devops-project
+navigate to url: http://127.0.0.1:5000/?page=1 
