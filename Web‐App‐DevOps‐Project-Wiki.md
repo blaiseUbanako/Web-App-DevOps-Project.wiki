@@ -41,12 +41,12 @@ I've taken the following steps in defining Network Services:
 * After confirming the execution plan using terraform plan, I pushed the IaC code files to the main project github repository, whilst ensuring large files such as .tfstate are ignored
 
 The following files were defined:
-main.tf: Configuration file
-variables.tf: That holds variables and enables us not to hard code reusable or sensitive information in the configuration file
-outputs.tf: Four our output artifacts
+* main.tf: Configuration file
+* variables.tf: That holds variables and enables us not to hard code reusable or sensitive information in the configuration file
+* outputs.tf: Four our output artifacts
 
 #### Commands used
-Terraform init: To initialise the terraform directory
-Terraform plan: To create an execution plan provides a preview of the changes that terraform will make to the infrastructure
-Terraform apply: To apply terraform changes to the infrastructure
+* Terraform init: To initialise the terraform directory
+* Terraform plan: To create an execution plan provides a preview of the changes that terraform will make to the infrastructure
+* Terraform apply: To apply terraform changes to the infrastructure
 
