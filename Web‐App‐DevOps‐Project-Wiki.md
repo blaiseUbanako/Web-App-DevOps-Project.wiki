@@ -50,3 +50,15 @@ The following files were defined:
 * Terraform plan: To create an execution plan provides a preview of the changes that terraform will make to the infrastructure
 * Terraform apply: To apply terraform changes to the infrastructure
 
+
+## Defining Network Services with IaC
+
+## Creating an AKS Cluster with IaC
+
+## Kubernetes Deployment to AKS
+
+## CICD Pipeline with Azure DevOps
+
+## AKS Cluster Monitoring
+
+## AKS Integration with Azure Key Vault and Secrets management
