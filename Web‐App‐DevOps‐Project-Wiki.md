@@ -57,6 +57,19 @@ The following files were defined:
 
 ## Kubernetes Deployment to AKS
 
+* STEP1: Add new image to manifest   ie:  image: blaiseubanako/devopsnew:v1
+
+* STEP2: Apply manifest : kubeclt apply -f application-manifest.yaml
+
+* STEP3: Get pods.
+kubectl get pods NB note port name you want to forward to
+
+* STEP4: Forward ports
+ kubectl port-forward {pod-name} 5000:5000
+
+* STEP5:
+Type 127.0.0.1:5000 into my
+
 ## CICD Pipeline with Azure DevOps
 
 ## AKS Cluster Monitoring
