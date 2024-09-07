@@ -56,6 +56,8 @@ The following files were defined:
 * Document the input and output variables throughout the module.
 
 ## Creating an AKS Cluster with IaC
+* Thoroughly document the process of provisioning an AKS cluster using Infrastructure as Code (IaC) by updating the README file on your project repository. 
+* Outline the steps taken to define the cluster, and document the input and output variables used in this module.
 
 ## Kubernetes Deployment to AKS
 
@@ -80,6 +82,10 @@ Type 127.0.0.1:5000 into the browser to access application
 * Describe the steps and mechanisms you would use to make the application accessible to team members. Additionally, discuss how you would share the application with external users if the need arises. Highlight any considerations or additional steps required to provide external access securely.
 
 ## CICD Pipeline with Azure DevOps
+* The specific configurations and settings of the CI/CD pipeline. 
+* This should include information about the source repository, build pipeline, release pipeline, and integration with Docker Hub and AKS.
+The validation steps you performed, emphasizing how you tested the functionality of your application. 
+* Make sure to note any issues encountered during the process.
 
 ## AKS Cluster Monitoring
 ### To Do
