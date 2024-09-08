@@ -1,4 +1,3 @@
-# Welcome to the Web-App-DevOps-Project wiki!
 
 ## Application Containerization Process: 
 I've taken the following steps to containerize the application:
