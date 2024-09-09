@@ -40,5 +40,5 @@ I plan to distribute the application to internal users through one of the follow
 * Describe the steps and mechanisms you would use to make the application accessible to team members. Additionally, discuss how you would share the application with external users if the need arises. Highlight any considerations or additional steps required to provide external access securely.
 
 ### Suggestions on sharing application with external users
-* virtual network
+* via virtual networks
 
